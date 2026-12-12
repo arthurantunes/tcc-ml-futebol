@@ -1,0 +1,4 @@
+﻿cenario,mesma_classe_pct,kappa,spearman
+Pesos iguais,91.2,0.934,0.982
+"Pesos sorteados, média",89.6,0.922,0.98
+"Pesos sorteados, 5% piores",86.5,0.899,0.968

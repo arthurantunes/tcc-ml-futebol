@@ -1,0 +1,79 @@
+﻿posicao,variavel,queda_acuracia,n_teste
+GOL,defesas,0.1769,121
+GOL,acerto de passes,0.1645,121
+GOL,duelos aéreos,0.0702,121
+GOL,desarmes,0.0529,121
+GOL,cortes,0.0496,121
+GOL,passes-chave,0.0231,121
+GOL,interceptações,0.0215,121
+GOL,grandes chances criadas,0.0091,121
+GOL,dribles,0.005,121
+GOL,gols,0.0,121
+GOL,finalizações,0.0,121
+GOL,expected goals,0.0,121
+GOL,assistências,-0.0,121
+ZAG,desarmes,0.2871,333
+ZAG,interceptações,0.2613,333
+ZAG,duelos aéreos,0.2024,333
+ZAG,cortes,0.1838,333
+ZAG,passes-chave,0.0111,333
+ZAG,gols,0.0093,333
+ZAG,expected goals,0.0057,333
+ZAG,finalizações,0.0051,333
+ZAG,acerto de passes,0.0003,333
+ZAG,defesas,0.0,333
+ZAG,dribles,-0.0021,333
+ZAG,assistências,-0.0036,333
+ZAG,grandes chances criadas,-0.0066,333
+LAT,desarmes,0.2377,260
+LAT,interceptações,0.2269,260
+LAT,passes-chave,0.22,260
+LAT,assistências,0.1919,260
+LAT,grandes chances criadas,0.0062,260
+LAT,dribles,0.0058,260
+LAT,expected goals,0.0015,260
+LAT,defesas,0.0,260
+LAT,duelos aéreos,-0.0015,260
+LAT,acerto de passes,-0.0038,260
+LAT,finalizações,-0.0085,260
+LAT,cortes,-0.0088,260
+LAT,gols,-0.0104,260
+VOL,desarmes,0.3271,428
+VOL,interceptações,0.2624,428
+VOL,acerto de passes,0.2178,428
+VOL,passes-chave,0.157,428
+VOL,grandes chances criadas,0.0129,428
+VOL,expected goals,0.011,428
+VOL,assistências,0.0105,428
+VOL,dribles,0.0047,428
+VOL,cortes,0.0026,428
+VOL,duelos aéreos,0.0019,428
+VOL,defesas,0.0,428
+VOL,finalizações,-0.0005,428
+VOL,gols,-0.0028,428
+MEI,assistências,0.2134,187
+MEI,passes-chave,0.1695,187
+MEI,acerto de passes,0.1535,187
+MEI,gols,0.1283,187
+MEI,grandes chances criadas,0.0107,187
+MEI,finalizações,0.0096,187
+MEI,cortes,0.0091,187
+MEI,expected goals,0.0075,187
+MEI,defesas,0.0,187
+MEI,dribles,-0.0059,187
+MEI,desarmes,-0.007,187
+MEI,duelos aéreos,-0.0112,187
+MEI,interceptações,-0.0118,187
+ATA,gols,0.4123,422
+ATA,expected goals,0.1469,422
+ATA,finalizações,0.1137,422
+ATA,assistências,0.0886,422
+ATA,grandes chances criadas,0.0028,422
+ATA,cortes,0.0021,422
+ATA,defesas,0.0,422
+ATA,duelos aéreos,-0.0002,422
+ATA,interceptações,-0.0017,422
+ATA,desarmes,-0.0026,422
+ATA,acerto de passes,-0.004,422
+ATA,passes-chave,-0.0043,422
+ATA,dribles,-0.0076,422

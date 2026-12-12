@@ -1,0 +1,803 @@
+{
+ "amostra": {
+  "n": 7004,
+  "brasil": 1324,
+  "classes": {
+   "baixo": 2337,
+   "alto": 2335,
+   "medio": 2332
+  },
+  "posicoes": {
+   "GOL": 491,
+   "ZAG": 1378,
+   "LAT": 1085,
+   "VOL": 1607,
+   "MEI": 687,
+   "ATA": 1756
+  }
+ },
+ "mudanca_alvo": {
+  "registros_mudaram": 254,
+  "pct": 3.63,
+  "entre_xg_ausente": 148,
+  "atacantes_mudaram": 254
+ },
+ "modelos": {
+  "treino": 5253,
+  "teste": 1751,
+  "atletas_teste": 1473,
+  "n_atributos": 25,
+  "tabela4": [
+   {
+    "modelo": "Regressao_Logistica",
+    "acuracia": 0.621,
+    "ic95_inf": 0.598,
+    "ic95_sup": 0.644,
+    "precisao": 0.618,
+    "recall": 0.621,
+    "f1_macro": 0.62,
+    "kappa_ponderado": 0.623
+   },
+   {
+    "modelo": "Random_Forest",
+    "acuracia": 0.806,
+    "ic95_inf": 0.786,
+    "ic95_sup": 0.824,
+    "precisao": 0.808,
+    "recall": 0.806,
+    "f1_macro": 0.807,
+    "kappa_ponderado": 0.84
+   },
+   {
+    "modelo": "Gradient_Boosting",
+    "acuracia": 0.856,
+    "ic95_inf": 0.839,
+    "ic95_sup": 0.873,
+    "precisao": 0.859,
+    "recall": 0.856,
+    "f1_macro": 0.857,
+    "kappa_ponderado": 0.882
+   }
+  ],
+  "dif_gb_rf": 0.0503,
+  "ic_dif": [
+   0.034,
+   0.067
+  ],
+  "melhores_parametros": {
+   "Random_Forest": {
+    "mod__max_depth": null,
+    "mod__min_samples_leaf": 1,
+    "mod__n_estimators": 400
+   },
+   "Gradient_Boosting": {
+    "mod__learning_rate": 0.1,
+    "mod__max_depth": 5,
+    "mod__n_estimators": 400
+   }
+  },
+  "matriz_confusao": {
+   "baixo": {
+    "baixo": 518,
+    "medio": 57,
+    "alto": 3
+   },
+   "medio": {
+    "baixo": 63,
+    "medio": 480,
+    "alto": 80
+   },
+   "alto": {
+    "baixo": 3,
+    "medio": 46,
+    "alto": 501
+   }
+  },
+  "erros": 252,
+  "extremos": 6,
+  "recall_classe": {
+   "baixo": 0.887,
+   "medio": 0.823,
+   "alto": 0.858
+  },
+  "acuracia_por_posicao": {
+   "GOL": 0.603,
+   "ZAG": 0.868,
+   "LAT": 0.862,
+   "VOL": 0.853,
+   "MEI": 0.861,
+   "ATA": 0.917
+  }
+ },
+ "agrupada": {
+  "acuracias": [
+   0.8551,
+   0.8651,
+   0.8658,
+   0.8565,
+   0.88
+  ],
+  "media": 0.8645,
+  "dp": 0.0099,
+  "f1_media": 0.8648
+ },
+ "robustez": [
+  {
+   "cenario": "Configuração revisada (sem bloqueios, imputação no treino)",
+   "n": 7004,
+   "acuracia": 0.8561,
+   "rotulos_teste_mudaram_pct": NaN
+  },
+  {
+   "cenario": "Com bloqueios (imputação no treino)",
+   "n": 7004,
+   "acuracia": 0.8572,
+   "rotulos_teste_mudaram_pct": NaN
+  },
+  {
+   "cenario": "Sem a variável expected goals",
+   "n": 7004,
+   "acuracia": 0.8287,
+   "rotulos_teste_mudaram_pct": NaN
+  },
+  {
+   "cenario": "Medianas da base completa (procedimento anterior)",
+   "n": 7004,
+   "acuracia": 0.8481,
+   "rotulos_teste_mudaram_pct": NaN
+  },
+  {
+   "cenario": "Sem os registros com expected goals ausente",
+   "n": 5065,
+   "acuracia": 0.8556,
+   "rotulos_teste_mudaram_pct": NaN
+  },
+  {
+   "cenario": "Variável-alvo calculada só com o treino",
+   "n": 7004,
+   "acuracia": 0.8498,
+   "rotulos_teste_mudaram_pct": 1.66
+  }
+ ],
+ "ausentes": {
+  "xg": 1939,
+  "xg_europa_2122": 1879,
+  "bloqueios_disponiveis": 396,
+  "bloqueios_pct_ausente": 94.3,
+  "xg_ausente_atacantes": 458
+ },
+ "sensibilidade": {
+  "tabela3": [
+   {
+    "cenario": "Pesos iguais",
+    "mesma_classe_pct": 91.2,
+    "kappa": 0.934,
+    "spearman": 0.982
+   },
+   {
+    "cenario": "Pesos sorteados, média",
+    "mesma_classe_pct": 89.6,
+    "kappa": 0.922,
+    "spearman": 0.98
+   },
+   {
+    "cenario": "Pesos sorteados, 5% piores",
+    "mesma_classe_pct": 86.5,
+    "kappa": 0.899,
+    "spearman": 0.968
+   }
+  ],
+  "acuracia_gb_pesos_iguais": 0.8624,
+  "retirada": [
+   {
+    "posicao": "GOL",
+    "metrica_retirada": "jogos_sem_sofrer",
+    "mesma_classe_pct": 52.7,
+    "kappa": 0.537
+   },
+   {
+    "posicao": "GOL",
+    "metrica_retirada": "defesas",
+    "mesma_classe_pct": 65.6,
+    "kappa": 0.683
+   },
+   {
+    "posicao": "GOL",
+    "metrica_retirada": "passes_certos_pct",
+    "mesma_classe_pct": 71.5,
+    "kappa": 0.777
+   },
+   {
+    "posicao": "ZAG",
+    "metrica_retirada": "desarmes",
+    "mesma_classe_pct": 67.3,
+    "kappa": 0.73
+   },
+   {
+    "posicao": "ZAG",
+    "metrica_retirada": "interceptacoes",
+    "mesma_classe_pct": 73.4,
+    "kappa": 0.791
+   },
+   {
+    "posicao": "ZAG",
+    "metrica_retirada": "duelos_aereos_pct",
+    "mesma_classe_pct": 73.1,
+    "kappa": 0.777
+   },
+   {
+    "posicao": "ZAG",
+    "metrica_retirada": "cortes",
+    "mesma_classe_pct": 77.5,
+    "kappa": 0.828
+   },
+   {
+    "posicao": "LAT",
+    "metrica_retirada": "desarmes",
+    "mesma_classe_pct": 71.0,
+    "kappa": 0.768
+   },
+   {
+    "posicao": "LAT",
+    "metrica_retirada": "assistencias",
+    "mesma_classe_pct": 78.1,
+    "kappa": 0.827
+   },
+   {
+    "posicao": "LAT",
+    "metrica_retirada": "key_passes",
+    "mesma_classe_pct": 75.7,
+    "kappa": 0.805
+   },
+   {
+    "posicao": "LAT",
+    "metrica_retirada": "interceptacoes",
+    "mesma_classe_pct": 71.2,
+    "kappa": 0.769
+   },
+   {
+    "posicao": "VOL",
+    "metrica_retirada": "desarmes",
+    "mesma_classe_pct": 64.5,
+    "kappa": 0.681
+   },
+   {
+    "posicao": "VOL",
+    "metrica_retirada": "interceptacoes",
+    "mesma_classe_pct": 71.8,
+    "kappa": 0.771
+   },
+   {
+    "posicao": "VOL",
+    "metrica_retirada": "passes_certos_pct",
+    "mesma_classe_pct": 71.7,
+    "kappa": 0.771
+   },
+   {
+    "posicao": "VOL",
+    "metrica_retirada": "key_passes",
+    "mesma_classe_pct": 77.7,
+    "kappa": 0.819
+   },
+   {
+    "posicao": "MEI",
+    "metrica_retirada": "assistencias",
+    "mesma_classe_pct": 77.0,
+    "kappa": 0.821
+   },
+   {
+    "posicao": "MEI",
+    "metrica_retirada": "key_passes",
+    "mesma_classe_pct": 82.5,
+    "kappa": 0.869
+   },
+   {
+    "posicao": "MEI",
+    "metrica_retirada": "passes_certos_pct",
+    "mesma_classe_pct": 78.3,
+    "kappa": 0.834
+   },
+   {
+    "posicao": "MEI",
+    "metrica_retirada": "gols",
+    "mesma_classe_pct": 82.7,
+    "kappa": 0.867
+   },
+   {
+    "posicao": "ATA",
+    "metrica_retirada": "gols",
+    "mesma_classe_pct": 73.7,
+    "kappa": 0.782
+   },
+   {
+    "posicao": "ATA",
+    "metrica_retirada": "xg",
+    "mesma_classe_pct": 89.3,
+    "kappa": 0.92
+   },
+   {
+    "posicao": "ATA",
+    "metrica_retirada": "finalizacoes",
+    "mesma_classe_pct": 89.7,
+    "kappa": 0.923
+   },
+   {
+    "posicao": "ATA",
+    "metrica_retirada": "assistencias",
+    "mesma_classe_pct": 87.1,
+    "kappa": 0.902
+   }
+  ]
+ },
+ "importancia_top5": {
+  "GOL": [
+   [
+    "acerto de passes",
+    0.24
+   ],
+   [
+    "defesas",
+    0.207
+   ],
+   [
+    "cortes",
+    0.141
+   ],
+   [
+    "duelos aéreos",
+    0.085
+   ],
+   [
+    "desarmes",
+    0.069
+   ]
+  ],
+  "ZAG": [
+   [
+    "interceptações",
+    0.215
+   ],
+   [
+    "desarmes",
+    0.185
+   ],
+   [
+    "duelos aéreos",
+    0.155
+   ],
+   [
+    "cortes",
+    0.122
+   ],
+   [
+    "acerto de passes",
+    0.066
+   ]
+  ],
+  "LAT": [
+   [
+    "desarmes",
+    0.192
+   ],
+   [
+    "interceptações",
+    0.178
+   ],
+   [
+    "passes-chave",
+    0.14
+   ],
+   [
+    "assistências",
+    0.134
+   ],
+   [
+    "grandes chances criadas",
+    0.07
+   ]
+  ],
+  "VOL": [
+   [
+    "desarmes",
+    0.23
+   ],
+   [
+    "interceptações",
+    0.18
+   ],
+   [
+    "acerto de passes",
+    0.166
+   ],
+   [
+    "passes-chave",
+    0.087
+   ],
+   [
+    "cortes",
+    0.05
+   ]
+  ],
+  "MEI": [
+   [
+    "passes-chave",
+    0.189
+   ],
+   [
+    "assistências",
+    0.187
+   ],
+   [
+    "acerto de passes",
+    0.131
+   ],
+   [
+    "grandes chances criadas",
+    0.088
+   ],
+   [
+    "gols",
+    0.087
+   ]
+  ],
+  "ATA": [
+   [
+    "gols",
+    0.378
+   ],
+   [
+    "expected goals",
+    0.178
+   ],
+   [
+    "finalizações",
+    0.153
+   ],
+   [
+    "assistências",
+    0.066
+   ],
+   [
+    "desarmes",
+    0.038
+   ]
+  ]
+ },
+ "importancia_permutacao_top3": {
+  "GOL": [
+   [
+    "defesas",
+    0.177
+   ],
+   [
+    "acerto de passes",
+    0.164
+   ],
+   [
+    "duelos aéreos",
+    0.07
+   ]
+  ],
+  "ZAG": [
+   [
+    "desarmes",
+    0.287
+   ],
+   [
+    "interceptações",
+    0.261
+   ],
+   [
+    "duelos aéreos",
+    0.202
+   ]
+  ],
+  "LAT": [
+   [
+    "desarmes",
+    0.238
+   ],
+   [
+    "interceptações",
+    0.227
+   ],
+   [
+    "passes-chave",
+    0.22
+   ]
+  ],
+  "VOL": [
+   [
+    "desarmes",
+    0.327
+   ],
+   [
+    "interceptações",
+    0.262
+   ],
+   [
+    "acerto de passes",
+    0.218
+   ]
+  ],
+  "MEI": [
+   [
+    "assistências",
+    0.213
+   ],
+   [
+    "passes-chave",
+    0.17
+   ],
+   [
+    "acerto de passes",
+    0.153
+   ]
+  ],
+  "ATA": [
+   [
+    "gols",
+    0.412
+   ],
+   [
+    "expected goals",
+    0.147
+   ],
+   [
+    "finalizações",
+    0.114
+   ]
+  ]
+ },
+ "regressao_indice": {
+  "acuracia": 0.8966,
+  "kappa_ponderado": 0.918,
+  "extremos": 3,
+  "r2": 0.946
+ },
+ "perfis": {
+  "d_min": -0.12,
+  "d_max": 0.18,
+  "n_signif": 8,
+  "d_min_um": -0.1,
+  "d_max_um": 0.21,
+  "n_signif_um": 6,
+  "n_metricas": 11
+ },
+ "finalizacao": {
+  "tabela": [
+   {
+    "indicador": "Conversão de finalizações (%)",
+    "media_BR": 10.1472,
+    "media_EU": 11.6213,
+    "mediana_BR": 10.0,
+    "mediana_EU": 11.11,
+    "d": -0.2382,
+    "p_welch": 0.0017,
+    "p_mannwhitney": 0.0038,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Gols por 90 min",
+    "media_BR": 0.2372,
+    "media_EU": 0.2668,
+    "mediana_BR": 0.2253,
+    "mediana_EU": 0.2405,
+    "d": -0.1736,
+    "p_welch": 0.0182,
+    "p_mannwhitney": 0.0643,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Grandes chances perdidas por 90 min",
+    "media_BR": 0.2436,
+    "media_EU": 0.2689,
+    "mediana_BR": 0.2253,
+    "mediana_EU": 0.2287,
+    "d": -0.1326,
+    "p_welch": 0.0701,
+    "p_mannwhitney": 0.2638,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Expected goals por 90 min",
+    "media_BR": 0.247,
+    "media_EU": 0.2775,
+    "mediana_BR": 0.2338,
+    "mediana_EU": 0.252,
+    "d": -0.2237,
+    "p_welch": 0.0015,
+    "p_mannwhitney": 0.0362,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Expected goals por finalização",
+    "media_BR": 0.1069,
+    "media_EU": 0.1211,
+    "mediana_BR": 0.1088,
+    "mediana_EU": 0.1174,
+    "d": -0.3388,
+    "p_welch": 0.0,
+    "p_mannwhitney": 0.0,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Gols menos expected goals por 90 min",
+    "media_BR": -0.0099,
+    "media_EU": -0.0107,
+    "mediana_BR": -0.0064,
+    "mediana_EU": -0.0091,
+    "d": 0.0077,
+    "p_welch": 0.9196,
+    "p_mannwhitney": 0.9705,
+    "n_BR": 219,
+    "n_EU": 825
+   },
+   {
+    "indicador": "Finalizações por 90 min",
+    "media_BR": 2.2923,
+    "media_EU": 2.2373,
+    "mediana_BR": 2.2609,
+    "mediana_EU": 2.2281,
+    "d": 0.0783,
+    "p_welch": 0.2721,
+    "p_mannwhitney": 0.2122,
+    "n_BR": 219,
+    "n_EU": 825
+   }
+  ],
+  "atletas": {
+   "Europa": 825,
+   "Brasil": 219
+  },
+  "xg_p90_todas_temporadas_media": {
+   "Brasil": 0.253,
+   "Europa": 0.285
+  }
+ },
+ "transferencia": {
+  "Europa->Brasil": 0.8603,
+  "Brasil->Europa": 0.7412,
+  "Europa->Europa (holdout)": 0.8585,
+  "Brasil->Brasil (holdout)": 0.7734,
+  "Europa (subamostras)->Brasil, média": 0.772,
+  "subamostras_min": 0.753,
+  "subamostras_max": 0.7938
+ },
+ "por_liga": {
+  "pct_alto": {
+   "Brasileirao": 35.6,
+   "Bundesliga": 34.8,
+   "La_Liga": 28.2,
+   "Ligue_1": 39.1,
+   "Premier_League": 36.2,
+   "Serie_A_Italia": 26.9
+  },
+  "p": 2.781402687314321e-14,
+  "chi2": 86.38514237088917,
+  "p_um_registro": 4.1351658535965714e-07,
+  "atletas": 3634
+ },
+ "estabilidade": {
+  "todos": {
+   "pares": 3235,
+   "atletas": 2013,
+   "concordancia": 50.9,
+   "acaso": 33.4,
+   "kappa": 0.455,
+   "p": 4.270869823217491e-148
+  },
+  "um_par": {
+   "pares": 2013,
+   "atletas": 2013,
+   "concordancia": 50.5,
+   "acaso": 33.4,
+   "kappa": 0.439,
+   "p": 3.761625513720487e-86
+  },
+  "transicao": {
+   "baixo": {
+    "baixo": 57.5,
+    "medio": 30.9,
+    "alto": 11.5
+   },
+   "medio": {
+    "baixo": 31.7,
+    "medio": 38.5,
+    "alto": 29.8
+   },
+   "alto": {
+    "baixo": 11.4,
+    "medio": 31.6,
+    "alto": 56.9
+   }
+  },
+  "por_posicao": {
+   "ATA": 50.6,
+   "GOL": 48.6,
+   "LAT": 50.1,
+   "MEI": 56.3,
+   "VOL": 53.7,
+   "ZAG": 46.4
+  }
+ },
+ "rating": {
+  "n": 7004,
+  "tabela": [
+   {
+    "modelo": "Regressao_Logistica",
+    "acuracia": 0.571,
+    "ic95_inf": 0.547,
+    "ic95_sup": 0.594,
+    "f1_macro": 0.561
+   },
+   {
+    "modelo": "Random_Forest",
+    "acuracia": 0.588,
+    "ic95_inf": 0.565,
+    "ic95_sup": 0.611,
+    "f1_macro": 0.578
+   },
+   {
+    "modelo": "Gradient_Boosting",
+    "acuracia": 0.579,
+    "ic95_inf": 0.555,
+    "ic95_sup": 0.602,
+    "f1_macro": 0.57
+   }
+  ],
+  "mediana": 6.84,
+  "min": 5.97,
+  "max": 8.05,
+  "media": 6.86,
+  "correlacoes": {
+   "ATA": {
+    "key_passes_p90": 0.48,
+    "assistencias_p90": 0.43,
+    "gols_p90": 0.52
+   },
+   "GOL": {
+    "key_passes_p90": 0.16,
+    "assistencias_p90": -0.01,
+    "gols_p90": NaN
+   },
+   "LAT": {
+    "key_passes_p90": 0.52,
+    "assistencias_p90": 0.4,
+    "gols_p90": 0.26
+   },
+   "MEI": {
+    "key_passes_p90": 0.68,
+    "assistencias_p90": 0.53,
+    "gols_p90": 0.53
+   },
+   "VOL": {
+    "key_passes_p90": 0.49,
+    "assistencias_p90": 0.4,
+    "gols_p90": 0.33
+   },
+   "ZAG": {
+    "key_passes_p90": 0.2,
+    "assistencias_p90": 0.18,
+    "gols_p90": 0.32
+   }
+  },
+  "melhores_parametros": {
+   "Random_Forest": {
+    "mod__max_depth": null,
+    "mod__min_samples_leaf": 3,
+    "mod__n_estimators": 400
+   },
+   "Gradient_Boosting": {
+    "mod__learning_rate": 0.05,
+    "mod__max_depth": 5,
+    "mod__n_estimators": 200
+   }
+  }
+ }
+}

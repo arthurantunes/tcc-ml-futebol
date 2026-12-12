@@ -1,0 +1,8 @@
+﻿,0
+Europa->Brasil,0.8603
+Brasil->Europa,0.7412
+Europa->Europa (holdout),0.8585
+Brasil->Brasil (holdout),0.7734
+"Europa (subamostras)->Brasil, média",0.772
+subamostras_min,0.753
+subamostras_max,0.7938

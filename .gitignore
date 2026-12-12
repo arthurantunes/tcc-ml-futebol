@@ -1,0 +1,5 @@
+data/
+results_revisao_banca_teste/
+__pycache__/
+*.pyc
+.venv/

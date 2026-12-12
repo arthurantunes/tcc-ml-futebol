@@ -1,0 +1,79 @@
+﻿posicao,variavel,importancia,n_treino
+GOL,acerto de passes,0.24,370
+GOL,defesas,0.2069,370
+GOL,cortes,0.1413,370
+GOL,duelos aéreos,0.0851,370
+GOL,desarmes,0.0687,370
+GOL,passes-chave,0.0681,370
+GOL,interceptações,0.0676,370
+GOL,dribles,0.0602,370
+GOL,grandes chances criadas,0.0215,370
+GOL,assistências,0.0172,370
+GOL,finalizações,0.0131,370
+GOL,expected goals,0.0104,370
+GOL,gols,0.0,370
+ZAG,interceptações,0.2151,1045
+ZAG,desarmes,0.1849,1045
+ZAG,duelos aéreos,0.1552,1045
+ZAG,cortes,0.1223,1045
+ZAG,acerto de passes,0.0663,1045
+ZAG,finalizações,0.0493,1045
+ZAG,passes-chave,0.0466,1045
+ZAG,dribles,0.0463,1045
+ZAG,expected goals,0.0444,1045
+ZAG,gols,0.0277,1045
+ZAG,grandes chances criadas,0.0252,1045
+ZAG,assistências,0.0166,1045
+ZAG,defesas,0.0,1045
+LAT,desarmes,0.192,825
+LAT,interceptações,0.1776,825
+LAT,passes-chave,0.1403,825
+LAT,assistências,0.1338,825
+LAT,grandes chances criadas,0.0703,825
+LAT,dribles,0.0507,825
+LAT,finalizações,0.0468,825
+LAT,acerto de passes,0.0429,825
+LAT,expected goals,0.0408,825
+LAT,cortes,0.0407,825
+LAT,duelos aéreos,0.0404,825
+LAT,gols,0.0235,825
+LAT,defesas,0.0002,825
+VOL,desarmes,0.2302,1179
+VOL,interceptações,0.1801,1179
+VOL,acerto de passes,0.1664,1179
+VOL,passes-chave,0.0869,1179
+VOL,cortes,0.0499,1179
+VOL,finalizações,0.0482,1179
+VOL,duelos aéreos,0.0457,1179
+VOL,dribles,0.0449,1179
+VOL,grandes chances criadas,0.0416,1179
+VOL,expected goals,0.0402,1179
+VOL,assistências,0.0362,1179
+VOL,gols,0.0296,1179
+VOL,defesas,0.0,1179
+MEI,passes-chave,0.1887,500
+MEI,assistências,0.1874,500
+MEI,acerto de passes,0.1307,500
+MEI,grandes chances criadas,0.088,500
+MEI,gols,0.0871,500
+MEI,finalizações,0.0732,500
+MEI,cortes,0.0654,500
+MEI,expected goals,0.0411,500
+MEI,interceptações,0.039,500
+MEI,duelos aéreos,0.0354,500
+MEI,dribles,0.0327,500
+MEI,desarmes,0.0314,500
+MEI,defesas,0.0,500
+ATA,gols,0.3777,1334
+ATA,expected goals,0.1784,1334
+ATA,finalizações,0.1529,1334
+ATA,assistências,0.0657,1334
+ATA,desarmes,0.038,1334
+ATA,interceptações,0.0302,1334
+ATA,grandes chances criadas,0.0292,1334
+ATA,passes-chave,0.0267,1334
+ATA,acerto de passes,0.0266,1334
+ATA,dribles,0.0257,1334
+ATA,cortes,0.0248,1334
+ATA,duelos aéreos,0.0241,1334
+ATA,defesas,0.0,1334

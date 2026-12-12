@@ -1,0 +1,8 @@
+# versões usadas nos resultados do TCC (Python 3.14.3)
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.2.0
+matplotlib==3.10.9
+tabulate==0.10.0

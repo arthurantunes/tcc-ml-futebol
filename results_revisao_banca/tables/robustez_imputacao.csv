@@ -1,0 +1,7 @@
+﻿cenario,n,acuracia,rotulos_teste_mudaram_pct
+"Configuração revisada (sem bloqueios, imputação no treino)",7004,0.8561,
+Com bloqueios (imputação no treino),7004,0.8572,
+Sem a variável expected goals,7004,0.8287,
+Medianas da base completa (procedimento anterior),7004,0.8481,
+Sem os registros com expected goals ausente,5065,0.8556,
+Variável-alvo calculada só com o treino,7004,0.8498,1.66

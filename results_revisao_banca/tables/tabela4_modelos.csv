@@ -1,0 +1,4 @@
+﻿modelo,acuracia,ic95_inf,ic95_sup,precisao,recall,f1_macro,kappa_ponderado
+Regressao_Logistica,0.621,0.598,0.644,0.618,0.621,0.62,0.623
+Random_Forest,0.806,0.786,0.824,0.808,0.806,0.807,0.84
+Gradient_Boosting,0.856,0.839,0.873,0.859,0.856,0.857,0.882
